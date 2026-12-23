@@ -11,7 +11,7 @@ trim_trailing_whitespace = true
 [*.cs]
 indent_size = 4
 
-[**/*{.-}lock.json]
+[**/*[.-]lock.json]
 generated_code = true
 charset = unset
 end_of_line = unset
